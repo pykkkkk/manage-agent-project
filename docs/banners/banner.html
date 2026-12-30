@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>manage-agent-project — README banner variants (1280×640)</title>
+<style>
+  :root { --sans: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif; }
+  body { margin: 0; padding: 32px; background: #e2e8f0; font-family: var(--sans); }
+  h1 { font-size: 20px; margin: 0 0 20px; }
+  .variant { margin-bottom: 28px; }
+  .variant > p { font: 600 14px var(--sans); margin: 0 0 8px; }
+  .banner {
+    position: relative; width: 1280px; height: 640px; box-sizing: border-box;
+    padding: 48px; border-radius: 24px; overflow: hidden;
+  }
+  .minimalist { background: #f8fafc; border: 1.5px solid #e2e8f0; color: #0f172a; }
+  .geometric { background: #0b1220; border: 2px solid #1e3a5f; color: #f8fafc;
+    background-image: linear-gradient(#16233a 1px, transparent 1px), linear-gradient(90deg, #16233a 1px, transparent 1px);
+    background-size: 40px 40px; }
+  .gradient { background: linear-gradient(180deg, #e0f2fe, #dcfce7); border: 1.5px solid #cbd5e1; color: #0f172a; }
+  .frame { position: absolute; inset: 48px; border-radius: 24px; }
+  .minimalist .frame { background: #fff; border: 1.5px solid #e2e8f0; }
+  .geometric .frame { background: #0f1b2e; border: 2px solid #1e3a5f; }
+  .gradient .frame { background: #fff; border: 1.5px solid #cbd5e1; }
+  .grid-panel { position: absolute; left: 640px; top: 40px; width: 512px; height: 296px; border-radius: 18px; }
+  .minimalist .grid-panel { background: #f1f5f9; }
+  .geometric .grid-panel { background: #111f35; border: 1px solid #1e3a5f; }
+  .gradient .grid-panel { background: #f0fdfa; }
+  .mark { position: absolute; left: 96px; top: 96px; display: grid; grid-template-columns: repeat(3, 12px); gap: 6px; }
+  .mark i { width: 12px; height: 12px; border-radius: 3px; display: block; }
+  .title { position: absolute; left: 96px; top: 160px; font-size: 50px; font-weight: 700; letter-spacing: -0.02em; }
+  .subtitle { position: absolute; left: 96px; top: 232px; font-size: 27px; font-weight: 700; color: #0284c7; }
+  .geometric .subtitle { color: #38bdf8; }
+  .gradient .subtitle { color: #0d9488; }
+  .zh { position: absolute; left: 96px; top: 280px; font-size: 19px; color: #475569; }
+  .geometric .zh { color: #cbd5e1; }
+  .files { position: absolute; left: 96px; top: 344px; display: grid; grid-template-columns: 213px 213px; gap: 0; }
+  .files div { height: 40px; }
+  .files b { font-size: 17px; }
+  .files small { display: block; font-size: 13px; color: #64748b; }
+  .geometric .files small { color: #94a3b8; }
+  .dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 10px; vertical-align: -1px; }
+  .facts { position: absolute; left: 96px; top: 540px; font-size: 16px; color: #475569; }
+  .geometric .facts { color: #cbd5e1; }
+  .cta { position: absolute; left: 1032px; top: 522px; width: 152px; height: 52px; border-radius: 12px;
+    background: #0284c7; color: #fff; font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .geometric .cta { background: #38bdf8; color: #0b1220; }
+  .cards { position: absolute; left: 672px; top: 64px; display: grid; grid-template-columns: repeat(3, 148px);
+    grid-template-rows: repeat(2, 114px); column-gap: 16px; row-gap: 16px; }
+  .card { border-radius: 14px; padding: 16px; box-sizing: border-box; background: #fff; border: 1.5px solid #e2e8f0;
+    box-shadow: 2px 4px 0 #e2e8f0; }
+  .geometric .card { background: #16233a; border-color: #334155; box-shadow: 2px 4px 0 #0f172a; }
+  .gradient .card { box-shadow: 2px 4px 0 #e2e8f0; }
+  .card i { display: block; width: 32px; height: 32px; border-radius: 8px; margin-bottom: 14px; }
+  .card b { display: block; font-size: 17px; margin-bottom: 4px; }
+  .card small { font-size: 13px; color: #64748b; }
+  .geometric .card small { color: #94a3b8; }
+</style>
+</head>
+<body>
+<h1>README / GitHub Social Preview banners — 1280×640, safe zone 96–1184 × 96–544</h1>
+<!-- Minimalist variant (selected for README) -->
+<div class="variant"><p>1. Minimalist (selected) → minimalist-1280x640.png</p>
+<div class="banner minimalist">
+  <div class="frame"></div><div class="grid-panel"></div>
+  <div class="mark"><i style="background:#0284c7"></i><i style="background:#16a34a"></i><i style="background:#d97706"></i><i style="background:#7c3aed"></i><i style="background:#0891b2"></i><i style="background:#e11d48"></i></div>
+  <div class="title">manage-agent-project</div>
+  <div class="subtitle">Six-File Project Documentation Workflow</div>
+  <div class="zh">六文件项目文档工作流 Skill · 先读 → 再改 → 后写</div>
+  <div class="files">
+    <div><span class="dot" style="background:#0284c7"></span><b>PROJECT.md</b><small>What / how / limits</small></div>
+    <div><span class="dot" style="background:#7c3aed"></span><b>DONE.md</b><small>Completed archive</small></div>
+    <div><span class="dot" style="background:#16a34a"></span><b>AGENTS.md</b><small>Rules &amp; invariants</small></div>
+    <div><span class="dot" style="background:#0891b2"></span><b>BACKLOG.md</b><small>Deferred ideas</small></div>
+    <div><span class="dot" style="background:#d97706"></span><b>TODO.md</b><small>Now &amp; in progress</small></div>
+    <div><span class="dot" style="background:#e11d48"></span><b>CHANGELOG.md</b><small>Releases &amp; decisions</small></div>
+  </div>
+  <div class="facts">Python 3.10+ · DSH 0.4.0+ · MIT 0.2.0</div>
+  <div class="cta">Get started →</div>
+  <div class="cards">
+    <div class="card"><i style="background:#0284c7"></i><b>PROJECT</b><small>scope</small></div>
+    <div class="card"><i style="background:#16a34a"></i><b>AGENTS</b><small>rules</small></div>
+    <div class="card"><i style="background:#d97706"></i><b>TODO</b><small>tasks</small></div>
+    <div class="card"><i style="background:#7c3aed"></i><b>DONE</b><small>archive</small></div>
+    <div class="card"><i style="background:#0891b2"></i><b>BACKLOG</b><small>ideas</small></div>
+    <div class="card"><i style="background:#e11d48"></i><b>CHANGELOG</b><small>releases</small></div>
+  </div>
+</div></div>
+<!-- Dark geometric and gradient variants share the same DOM with different classes; see PNG exports. -->
+</body>
+</html>

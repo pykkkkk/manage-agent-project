@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="title desc">
+  <title id="title">manage-agent-project six-file workflow</title>
+  <desc id="desc">Pre-flight reads PROJECT, AGENTS, TODO and BACKLOG; after changes, write-back updates TODO, DONE, BACKLOG, CHANGELOG, PROJECT and AGENTS.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+    <style>
+      .t { font: 600 15px 'Segoe UI', 'Microsoft YaHei', sans-serif; fill: #0f172a; }
+      .s { font: 12px 'Segoe UI', 'Microsoft YaHei', sans-serif; fill: #475569; }
+      .h { font: 700 18px 'Segoe UI', 'Microsoft YaHei', sans-serif; fill: #0f172a; }
+      .box { rx: 10; ry: 10; stroke-width: 1.5; }
+      .flow { stroke: #475569; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="960" height="440" fill="#f8fafc"/>
+  <text x="32" y="42" class="h">Six-file project documentation workflow</text>
+  <text x="32" y="66" class="s">One question per file · pre-flight before edits · write-back after edits</text>
+
+  <rect x="32" y="96" width="180" height="276" fill="#e0f2fe" stroke="#0284c7" class="box"/>
+  <text x="52" y="128" class="t">Pre-flight (read)</text>
+  <text x="52" y="156" class="s">PROJECT.md — scope</text>
+  <text x="52" y="182" class="s">AGENTS.md — invariants</text>
+  <text x="52" y="208" class="s">TODO.md — current task</text>
+  <text x="52" y="234" class="s">BACKLOG.md — ideas</text>
+  <text x="52" y="276" class="s">No edits before</text>
+  <text x="52" y="296" class="s">these four are read.</text>
+
+  <rect x="266" y="164" width="140" height="76" fill="#dcfce7" stroke="#16a34a" class="box"/>
+  <text x="290" y="196" class="t">Make changes</text>
+  <text x="290" y="220" class="s">code / docs</text>
+
+  <rect x="460" y="96" width="468" height="276" fill="#fef3c7" stroke="#d97706" class="box"/>
+  <text x="482" y="128" class="t">Write-back (update by event)</text>
+  <text x="482" y="158" class="s">TODO.md → DONE.md : completed item</text>
+  <text x="482" y="184" class="s">CHANGELOG.md : behavior / contract / decision</text>
+  <text x="482" y="210" class="s">PROJECT.md : scope / run / limits</text>
+  <text x="482" y="236" class="s">AGENTS.md : commands / map / invariants</text>
+  <text x="482" y="262" class="s">BACKLOG.md : deferred idea (5 fields)</text>
+  <text x="482" y="304" class="s">python scripts/audit.py &lt;project-root&gt;</text>
+  <text x="482" y="328" class="s">verifies the six files stay consistent</text>
+
+  <path d="M 212 202 L 260 202" class="flow"/>
+  <path d="M 406 202 L 454 202" class="flow"/>
+  <text x="32" y="410" class="s">scaffold.py creates the six-file skeleton; audit.py checks completeness and consistency.</text>
+</svg>

@@ -1,0 +1,10 @@
+# manage-agent-project
+
+> 六文件项目文档工作流 Skill：用 PROJECT / AGENTS / TODO / DONE / BACKLOG / CHANGELOG 固定职责边界，支持骨架生成与一致性体检；Python 标准库，MIT 许可。
+
+- [README (English)](https://github.com/pykkkkk/manage-agent-project#readme): overview, install, usage, facts block, limitations
+- [README (简体中文)](https://github.com/pykkkkk/manage-agent-project/blob/main/README.zh-CN.md): 中文概览、安装、用法与限制
+- [SKILL.md](https://github.com/pykkkkk/manage-agent-project/blob/main/SKILL.md): main workflow, pre-flight, write-back table, anti-patterns
+- [Bootstrap](https://github.com/pykkkkk/manage-agent-project/blob/main/references/bootstrap.md): new project setup and existing project takeover
+- [Sync rules](https://github.com/pykkkkk/manage-agent-project/blob/main/references/sync-rules.md): entry formats, event-to-file map, conflict resolution
+- [Changelog](https://github.com/pykkkkk/manage-agent-project/blob/main/CHANGELOG.md): released versions
